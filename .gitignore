@@ -33,3 +33,5 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+android-benchmark-lab.code-workspace
