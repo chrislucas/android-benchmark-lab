@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema da janela (antes do Compose desenhar). Fundo sem cor = sem "flash" extra no cold start. -->
+    <style name="Theme.JankyPulse" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
